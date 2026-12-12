@@ -1,59 +1,50 @@
-# Nadya Launcher
+# NadyaLauncher - Minecraft Java Edition Launcher
 
-**Nadya Launcher** — проект лаунчера Minecraft для Windows. Здесь публикуются тестовые сборки, новости о версиях и информация о развитии проекта.
+## About
+NadyaLauncher is a personal Minecraft (Java Edition) launcher for Windows 10/11, built with Python + PyWebView2. Features a Y2K/Windows XP/Winamp-inspired Risograph aesthetic UI.
 
-> **Статус проекта: ранняя версия (Pre-release).** Возможны ошибки, изменения интерфейса и неполадки. Сборка пока не считается стабильным релизом.
+## Features
+- **Install/Run**: Vanilla / Fabric / Forge versions
+- **Auto-optimization**: Hardware detection + profile application (low/medium/high)
+- **Auth modes**: Offline / Microsoft (device code) / Ely.by
+- **Mod manager**: Modrinth search/download, direct .jar URLs, compatibility checking
+- **Skin system**: PNG 64x64/64x32 upload, local save, Mojang/Microsoft upload
+- **Server list**: Save/quick-connect with `--server --port` support
+- **Settings**: Nickname, RAM allocation, Java path, JVM args, themes
 
-## Скачать
+## Friends & Chat
+- Add a friend by nickname; both players must add each other's nickname
+- Real chat and online status between different PCs (no own server needed)
+- Transport: public MQTT relay (`broker.hivemq.com`, fallback `broker.emqx.io`)
+- Messages are not stored on the relay (QoS 1, no retained chat), only the
+  online/offline status is retained; local history is kept in `friends.json`
+- Plain-text messages pass through a third-party broker: do not send secrets
 
-[**Скачать NadyaLauncher.exe**](https://github.com/Nsnsnsnsnsnsnn/NadyaLauncherMC/releases/download/exe/NadyaLauncher.exe)
+## Installation
+```bat
+# From source
+python -m pip install -r requirements.txt
+python src\main.py
 
-Или открой [страницу всех релизов](https://github.com/Nsnsnsnsnsnsnn/NadyaLauncherMC/releases), чтобы посмотреть доступные сборки и заметки к ним.
+# To build EXE
+build.bat
+# => dist\NadyaLauncher.exe + desktop shortcut
+```
 
-### Текущая опубликованная сборка
+## Requirements
+- Windows 10/11 x64
+- Python 3.10+
+- WebView2 Runtime (usually pre-installed)
+- Java 17/21 (for Minecraft runtime)
 
-| Параметр | Значение |
-|---|---|
-| Название | NadyaLauncher release1 |
-| Канал | Pre-release |
-| Файл | `NadyaLauncher.exe` |
-| Размер файла | около 40,1 МиБ |
-| Тег релиза | `exe` |
+## Project Structure
+- `src/` - Python source code (backend + frontend)
+- `dist/` - Build output (NadyaLauncher.exe)
+- `build.bat` / `build.py` - Build scripts
+- `requirements.txt` - Dependencies
 
-## О проекте
+## Screenshot Style
+Y2K aesthetic: beige paper background, cyan-blue accents, orange highlights, halftone textures, retro window frames, Risograph grain effect.
 
-Цель Nadya Launcher — сделать удобный способ запускать Minecraft и в дальнейшем добавить инструменты для совместной игры.
-
-### В планах
-
-- **Друзья** — отдельная вкладка для списка друзей.
-- **Игровые комнаты** — возможность собираться для совместной игры без необходимости вручную настраивать Radmin VPN.
-- Дальнейшее развитие интерфейса и функций лаунчера.
-
-Это планы, а не обещание, что все перечисленные функции уже присутствуют в опубликованной сборке.
-
-## Установка
-
-1. Скачай `NadyaLauncher.exe` со страницы релиза.
-2. Перед запуском проверь файл средствами безопасности Windows.
-3. Запускай программу только в том случае, если доверяешь источнику сборки.
-
-Поскольку это ранняя сборка, не используй её как единственный способ управления важными игровыми файлами и заранее сохрани резервные копии нужных данных.
-
-## Сообщить об ошибке
-
-При описании проблемы укажи:
-- версию Windows;
-- что именно ты делал перед появлением ошибки;
-- текст ошибки или скриншот;
-- повторяется ли проблема после перезапуска.
-
-Не публикуй пароли, токены, ключи API, файлы авторизации Microsoft или другие личные данные. Перед отправкой логов проверь, не содержат ли они такую информацию.
-
-## О проекте и правах
-
-Nadya Launcher — независимый проект сообщества. Он не связан с Mojang Studios или Microsoft и не является официальным продуктом Minecraft. Minecraft — товарный знак соответствующих правообладателей.
-
----
-
-Спасибо, что интересуешься **Nadya Launcher**! 💜
+## GitHub
+Project source: https://github.com/Nsnsnsnsnsnsnn/NadyaLauncherMC

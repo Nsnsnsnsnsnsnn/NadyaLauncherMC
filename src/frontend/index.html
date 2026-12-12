@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NadyaLauncher</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 1h3v2h2v3h-2v2h-3v-2h-2v-3h2v-2z"/></svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">NadyaLauncher</div>
+          <div class="brand-sub">Minecraft Java Edition</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-page="play"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span>Играть</span></button>
+        <button class="nav-item" data-page="versions"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2 2 7l10 5 10-5-10-5zm0 7L2 4v2l10 5 10-5V4l-10 5zm0 4L2 8v2l10 5 10-5V4l-10 5zm0 4L2 12v2l10 5 10-5v-2l-10 5z"/></svg></span><span>Версии</span></button>
+        <button class="nav-item" data-page="mods"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5A2.5 2.5 0 0 0 10.5 1 2.5 2.5 0 0 0 8 3.5V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 2.7 2.7 2.7 2.7 0 0 1-2.7 2.7H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 2.7-2.7 2.7 2.7 0 0 1 2.7 2.7V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-2.5-2.5z"/></svg></span><span>Моды</span></button>
+        <button class="nav-item" data-page="skins"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.42 0-8 2.13-8 4.75V21h16v-2.25C20 16.13 16.42 14 12 14z"/></svg></span><span>Скин</span></button>
+        <button class="nav-item" data-page="servers"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4 1h16v6H4V1zm0 8h16v6H4V9zm0 8h16v6H4v-6zm2-13v2h2V4H6zm0 8v2h2v-2H6zm0 8v2h2v-2H6z"/></svg></span><span>Серверы</span></button>
+        <button class="nav-item" data-page="friends"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-3h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 17.5L12 9 4 17.5v-3h16v3z"/></svg></span><span>Друзья</span></button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19.14 12.94a7.43 7.43 0 0 0 .05-.94 7.43 7.43 0 0 0-.05-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.16 7.16 0 0 0-1.63-.94l-.36-2.54A.5.5 0 0 0 13.88 2h-3.76a.5.5 0 0 0-.5.42l-.36 2.54c-.58.23-1.12.54-1.63.94l-2.39-.96a.5.5 0 0 0-.61.22L2.71 8.48a.5.5 0 0 0 .12.64l2.03 1.58c-.03.31-.05.63-.05.94s.02.63.05.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.39.3.61.22l2.39-.96c.5.4 1.05.72 1.63.94l.36 2.54c.05.24.26.42.5.42h3.76c.24 0 .45-.18.5-.42l.36-2.54c.58-.22 1.13-.54 1.63-.94l2.39.96c.22.08.48 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1 1 12 8a3.5 3.5 0 0 1 0 7.5z"/></svg></span><span>Настройки</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="hw-pill" id="hwPill" title="Профиль железа"><span class="dot"></span><span id="hwPillText">Определение ПК...</span></div>
+        <button class="ghost-btn" id="themeToggle" title="Переключить тему">
+          <svg id="themeIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.8.88-3.39 2.26-4.4A8.99 8.99 0 0 0 12 3z"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Играть</h1>
+          <p id="pageSubtitle" class="subtitle">Запуск Minecraft с автоматической оптимизацией</p>
+        </div>
+        <div class="topbar-right">
+          <div class="user-chip" id="userChip">
+            <div class="avatar" id="avatar">N</div>
+            <div class="user-meta">
+              <div class="user-name" id="userName">Nadya</div>
+              <div class="user-mode" id="userMode">Офлайн</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="page active" id="page-play">
+        <div class="play-layout">
+          <div class="hero-card card">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+              <div class="eyebrow">Готово к запуску</div>
+              <h2 class="hero-title">Minecraft</h2>
+              <p class="hero-desc" id="heroDesc">Выберите версию, и лаунчер сам подберёт оптимальные настройки под ваш ПК.</p>
+              <div class="hero-row">
+                <div class="field compact">
+                  <label>Версия</label>
+                  <select id="playVersionSelect" class="select"></select>
+                </div>
+                <div class="field compact">
+                  <label>Загрузчик</label>
+                  <select id="playLoaderSelect" class="select">
+                    <option value="vanilla">Vanilla</option>
+                    <option value="fabric">Fabric</option>
+                    <option value="forge">Forge</option>
+                  </select>
+                </div>
+              </div>
+              <div class="hero-actions">
+                <button class="btn-primary" id="playBtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span id="playBtnText">Играть</span></button>
+                <button class="btn-tonal" id="openFolderBtn">Папка игры</button>
+              </div>
+              <div class="progress-wrap" id="launchProgressWrap">
+                <div class="progress-meta"><span id="launchStatus">Ожидание</span><span id="launchPercent">0%</span></div>
+                <div class="progress-bar"><div class="progress-fill" id="launchProgressFill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-cards">
+            <div class="card info-card">
+              <div class="card-title-row"><h3>Ваш ПК</h3><button class="text-btn" id="refreshHwBtn">Обновить</button></div>
+              <div class="hw-grid">
+                <div class="hw-item"><span class="hw-label">CPU</span><span class="hw-value" id="hwCpu">—</span></div>
+                <div class="hw-item"><span class="hw-label">RAM</span><span class="hw-value" id="hwRam">—</span></div>
+                <div class="hw-item"><span class="hw-label">GPU</span><span class="hw-value" id="hwGpu">—</span></div>
+                <div class="hw-item"><span class="hw-label">Профиль</span><span class="hw-value" id="hwProfile">—</span></div>
+              </div>
+              <p class="muted small" id="profileDesc">Профиль подбирается автоматически при первом запуске.</p>
+            </div>
+
+            <div class="card info-card">
+              <div class="card-title-row"><h3>Быстрый сервер</h3></div>
+              <div class="field"><label>Сохранённый сервер</label><select id="quickServerSelect" class="select"></select></div>
+              <div class="row gap8">
+                <button class="btn-tonal small-btn" id="quickConnectBtn">Запустить и подключиться</button>
+                <button class="text-btn" id="copyServerBtn">Копировать IP</button>
+              </div>
+              <p class="muted small">Если версия не поддерживает авто-подключение, IP можно вставить вручную в меню Multiplayer.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-versions">
+        <div class="card">
+          <div class="card-title-row"><div><h3>Установка версий</h3><p class="muted small">Скачивание Vanilla / Fabric / Forge.</p></div></div>
+          <div class="row gap8"><label class="check"><input type="checkbox" id="showSnapshots"> <span>Snapshots</span></label><button class="btn-tonal small-btn" id="refreshVersionsBtn">Обновить</button></div>
+          <div class="form-grid"><label>Версия Minecraft<select id="versionSelect" class="select"></select></div><div class="field"><label>Загрузчик<select id="loaderSelect" class="select"><option value="vanilla">Vanilla</option><option value="fabric">Fabric</option><option value="forge">Forge</option></select></div><div class="field align-end"><button class="btn-primary" id="installVersionBtn">Установить</button></div></div>
+          <div class="progress-wrap" id="installProgressWrap"><div class="progress-meta"><span id="installStatus">Готово к установке</span><span id="installPercent">0%</span></div><div class="progress-bar"><div class="progress-fill" id="installProgressFill"></div></div></div>
+        </div>
+        <div class="card mt16"><div class="card-title-row"><h3>Установленные версии</h3><span class="muted small" id="installedCount">0</span></div><div class="list" id="installedVersionsList"></div></div>
+      </section>
+
+      <section class="page" id="page-mods">
+        <div class="card"><div class="card-title-row"><div><h3>Поиск модов (Modrinth)</h3><p class="muted small">Установка в папку mods выбранной игры.</p></div></div><div class="form-grid mods-search-grid"><div class="field"><label>Название мода</label><input id="modSearchInput" class="input" placeholder="Sodium, Iris, JourneyMap..." /></div><div class="field"><label>Версия MC</label><input id="modMcVersionInput" class="input" placeholder="1.20.1" /></div><div class="field"><label>Загрузчик</label><select id="modLoaderSelect" class="select"><option value="">Любой</option><option value="fabric">Fabric</option><option value="forge">Forge</option><option value="quilt">Quilt</option><option value="neoforge">NeoForge</option></select></div><div class="field align-end"><button class="btn-primary" id="searchModsBtn">Найти</button></div></div><div class="field mt12"><label>Установить по прямой ссылке (.jar)</label><div class="row gap8"><input id="modUrlInput" class="input" placeholder="https://.../mod.jar" /><button class="btn-tonal" id="installModUrlBtn">Скачать</button></div></div></div><div class="split-grid mt16"><div class="card"><div class="card-title-row"><h3>Результаты поиска</h3><span class="muted small" id="modsSearchCount"></span><div class="list" id="modSearchResults"></div></div></div><div class="card"><div class="card-title-row"><h3>Установленные моды</h3><button class="text-btn" id="refreshModsBtn">Обновить</button><div class="list" id="installedModsList"></div></div></div></div>
+      </section>
+
+      <section class="page" id="page-skins">
+        <div class="split-grid"><div class="card"><div class="card-title-row"><div><h3>Скин персонажа</h3><p class="muted small">PNG 64x64 или 64x32. Для Microsoft можно загрузить в аккаунт Mojang.</p></div></div><div class="skin-layout"><div class="skin-preview-wrap"><div class="skin-preview" id="skinPreview"><div class="skin-placeholder" id="skinPlaceholder"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.42 0-8 2.13-8 4.75V21h16v-2.25C20 16.13 16.42 14 12 14z"/></svg><span>Нет скина</span></div><img id="skinPreviewImg" alt="Превью скина" /></div></div><div class="skin-actions"><div class="field"><label>Файл скина (.png)</label><div class="row gap8"><input id="skinPathInput" class="input" placeholder="Выберите файл..." readonly /><button class="btn-tonal" id="pickSkinBtn">Выбрать</button></div></div><div class="field"><label>Вариант модели</label><select id="skinVariantSelect" class="select"><option value="classic">Classic (Steve)</option><option value="slim">Slim (Alex)</option></select></div><div class="row gap8 wrap"><button class="btn-primary" id="saveSkinBtn">Сохранить в лаунчере</button><button class="btn-tonal" id="applySkinMojangBtn">Применить в Mojang</button></div><p class="muted small" id="skinStatus">Для Mojang нужен вход через Microsoft.</p></div></div><div class="card"><h3>Как это работает</h3><div class="note-list"><div class="note-item"><span class="note-dot"></span><span><b>Microsoft:</b> скин загружается в аккаунт Mojang и виден в игре.</span></div><div class="note-item"><span class="note-dot"></span><span><b>Офлайн/Ely.by:</b> скин сохраняется локально для превью. Отображение в игре зависит от типа аккаунта/сервера.</span></div><div class="note-item"><span class="note-dot"></span><span>Поддерживаются размеры <b>64x64</b> и <b>64x32</b>.</span></div></div></div></div></div>
+      </section>
+
+      <section class="page" id="page-servers">
+        <div class="split-grid"><div class="card"><div class="card-title-row"><div><h3>Сохранённые серверы</h3><p class="muted small">Список серверов хранится в конфиге лаунчера.</p></div></div><div class="form-grid server-form-grid"><div class="field"><label>Название</label><input id="serverNameInput" class="input" placeholder="Мой сервер" /></div><div class="field"><label>Адрес (IP:порт)</label><input id="serverAddressInput" class="input" placeholder="play.example.com:25565" /></div><div class="field align-end"><button class="btn-primary" id="addServerBtn">Сохранить</button></div></div><div class="list mt16" id="serversList"></div></div><div class="card"><h3>Подключение</h3><p class="muted">Выберите сервер и нажмите «Играть на сервере». Лаунчер передаст <code>--server</code> и <code>--port</code>.</p><div class="field mt16"><label>Выбранный сервер</label><input id="selectedServerInput" class="input" readonly placeholder="Сервер не выбран" /></div><div class="row gap8 mt12 wrap"><button class="btn-primary" id="playServerBtn">Играть на сервере</button><button class="btn-tonal" id="copySelectedServerBtn">Копировать адрес</button></div><div class="notice mt16"><b>Примечание:</b> если авто-подключение не сработало в конкретной версии, адрес можно вставить вручную в Multiplayer.</div></div></div>
+      </section>
+
+      <section class="page" id="page-friends">
+        <div class="card retro-window">
+          <div class="retro-window-bar"><span>ДРУЗЬЯ И ЧАТ</span><span class="bar-lines"></span></div>
+          <div class="card-pad">
+            <div class="field"><label>Режим входа</label><select id="friendsAuthMode" class="select">
+              <option value="offline">Офлайн</option>
+              <option value="microsoft">Microsoft (лицензия)</option>
+              <option value="elyby">Ely.by</option>
+            </select></div>
+            <div id="friendsMsBlock" class="auth-block mt12" style="display:none;">
+              <div class="muted small mb8">Microsoft: вход через код устройства.</div>
+              <div class="row gap8 wrap"><button class="btn-tonal" id="friendsMsLoginBtn">Войти Microsoft</button><button class="text-btn" id="friendsMsLogoutBtn">Выйти</button></div></div>
+            <div id="friendsElybyBlock" class="auth-block mt12" style="display:none;">
+              <div class="muted small mb8">Ely.by: вход по логину/email и паролю.</div>
+              <div class="field"><label>Логин или email Ely.by</label><input id="friendsElybyLoginInput" class="input" placeholder="username или email" /></div>
+              <div class="field"><label>Пароль Ely.by</label><input id="friendsElybyPasswordInput" class="input" type="password" placeholder="Пароль" /></div>
+              <div class="row gap8 wrap mt8"><button class="btn-tonal" id="friendsElybyLoginBtn">Войти Ely.by</button><button class="text-btn" id="friendsElybyLogoutBtn">Выйти</button></div></div>
+            <p class="muted small mt12" id="friendsAuthStatus">Офлайн-режим активен.</p>
+            <p class="muted small" id="friendsIdentityLabel"></p>
+            <div class="field mt12"><label>Добавить друга по нику</label>
+              <div class="row gap8"><input id="friendAddInput" class="input" placeholder="Ник друга (Minecraft)" maxlength="32" /><button class="btn-tonal" id="friendAddBtn">Добавить</button></div>
+              <p class="muted small mt8">Друг должен добавить ваш ник в ответ. Сообщения идут через публичный MQTT-релей — не отправляйте секретные данные.</p>
+            </div>
+            <div class="mt16">
+              <h3>Список друзей</h3>
+              <div class="list" id="friendsList">Загрузка списка друзей...</div>
+            </div>
+            <div class="mt16">
+              <h3>Чат</h3>
+              <div class="chat-area" id="chatArea">
+                <div class="chat-messages" id="chatMessages">
+                  <div class="system-message">Чат загружен. Выберите аккаунт для начала.</div>
+                </div>
+                <div class="chat-input-area">
+                  <input type="text" id="chatInput" class="input" placeholder="Введите сообщение..." />
+                  <button class="retro-btn small" id="chatSendBtn">Отправить</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="settings-grid">
+          <div class="card"><div class="card-title-row"><h3>Аккаунт</h3></div><div class="field"><label>Ник (для офлайн-режима)</label><input id="nicknameInput" class="input" placeholder="Nadya" maxlength="32" /></div><div class="field"><label>Режим входа</label><select id="authModeSelect" class="select"><option value="offline">Офлайн</option><option value="microsoft">Microsoft (лицензия)</option><option value="elyby">Ely.by</option></select></div><div id="msAuthBlock" class="auth-block mt12"><div class="muted small mb8">Microsoft: вход через код устройства (device code).</div><div class="row gap8 wrap"><button class="btn-tonal" id="msLoginBtn">Войти через Microsoft</button><button class="text-btn" id="msLogoutBtn">Выйти из Microsoft</button></div></div><div id="elybyAuthBlock" class="auth-block mt12" style="display:none;"><div class="muted small mb8">Ely.by: вход по логину/email и паролю (пароль не сохраняется, только токен сессии).</div><div class="field"><label>Логин или email Ely.by</label><input id="elybyLoginInput" class="input" placeholder="username или email" /></div><div class="field"><label>Пароль Ely.by</label><input id="elybyPasswordInput" class="input" type="password" placeholder="Пароль" /></div><div class="row gap8 wrap mt8"><button class="btn-tonal" id="elybyLoginBtn">Войти Ely.by</button><button class="text-btn" id="elybyLogoutBtn">Выйти из Ely.by</button></div></div><p class="muted small mt12" id="authStatus">Офлайн-режим активен.</p></div><div class="card"><div class="card-title-row"><h3>Оптимизация и память</h3><button class="text-btn" id="detectHwBtn">Определить заново</button></div><div class="field"><label>Профиль настроек</label><select id="profileSelect" class="select"><option value="auto">Авто (по железу)</option><option value="low">Низкий (слабый ПК)</option><option value="medium">Средний</option><option value="high">Высокий (мощный ПК)</option></select></div><label class="check mt8"><input type="checkbox" id="autoOptimizeCheck"> <span>Применять оптимизацию автоматически перед запуском</span></label><label class="check mt8"><input type="checkbox" id="ramAutoCheck"> <span>Подбирать RAM автоматически</span></label><div class="field mt12"><label>Выделение RAM: <b id="ramValueLabel">2048 MB</b><input id="ramRange" type="range" min="1024" max="16384" step="256" class="range" /><div class="range-marks"><span>1 GB</span><span id="ramMaxLabel">16 GB</span></div></div><p class="muted small" id="hwSummarySettings">Характеристики ПК ещё не определены.</p></div></div><div class="card"><div class="card-title-row"><h3>Игра и Java</h3></div><div class="form-grid two-col"><div class="field"><label>Ширина окна</label><input id="resWidthInput" class="input" type="number" min="800" step="1" /></div><div class="field"><label>Высота окна</label><input id="resHeightInput" class="input" type="number" min="600" step="1" /></div></div><div class="field mt12"><label>Путь к Java (необязательно)</label><div class="row gap8"><input id="javaPathInput" class="input" placeholder="C:\\Program Files\\Java\\bin\\javaw.exe" /><button class="btn-tonal" id="pickJavaBtn">Выбрать</button></div></div><div class="field mt12"><label>Доп. JVM аргументы (необязательно)</label><input id="jvmArgsInput" class="input" placeholder="-XX:+UseStringDeduplication" /></div></div></div><div class="card"><div class="card-title-row"><h3>Внешний вид и данные</h3></div><div class="field"><label>Тема</label><select id="themeSelect" class="select"><option value="dark">Тёмная</option><option value="light">Светлая</option></select></div><div class="row gap8 mt16 wrap"><button class="btn-tonal" id="openDataBtn">Открыть папку данных</button><button class="btn-tonal" id="openModsBtn">Открыть папку mods</button></div><p class="muted small mt16">Данные лаунчера: <code id="dataPathLabel">—</code></p><p class="muted small">Лог: <code id="logPathLabel">—</code></p></div></div><div class="row mt16 end"><button class="btn-primary" id="saveSettingsBtn">Сохранить настройки</button></div>
+      </section>
+
+      <div class="toast-area" id="toastArea"></div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

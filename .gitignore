@@ -1,6 +1,30 @@
-dist/
-build/
-*.log
+# Python
 __pycache__/
-*.pyc
-NadyaLauncher.lnk
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Launcher user data (config contains auth tokens!)
+config.json
+friends.json
+cache/
+skins/
+minecraft/
+mods/
+
+# Logs
+*.log
+logs/
+
+# OS / editors
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
